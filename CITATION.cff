@@ -4,6 +4,7 @@ message: "If you cite this formalization, white paper, or computational oracle, 
 type: software
 title: "Thin Vieta Reflection Groups, Apollonian–Octahedral Obstructions, Lattice Sandpile Identities, and Markov–Hurwitz Spectra: A Zero-Mathlib Six-Kernel Formalization"
 version: "3.0.0"
+doi: "10.5281/zenodo.24618594"
 date-released: "2026-11-27"
 authors:
   - family-names: "Donahue"
